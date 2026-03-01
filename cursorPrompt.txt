@@ -1,0 +1,205 @@
+Scan the entire project (both frontend and backend) and help me convert it into a production-ready, enterprise-grade Personal Finance Tracking Portal.
+
+This must be done in controlled phases.
+
+⚠️ VERY IMPORTANT RULES:
+
+Work phase-by-phase.
+
+After completing each phase → STOP.
+
+Summarize changes clearly.
+
+Wait for my validation before continuing.
+
+Document everything inside /docs folder.
+
+Follow industry standards and clean architecture.
+
+Use proper design patterns wherever applicable.
+
+Do not break existing functionality.
+
+🔹 PHASE 1 — Architecture Review & Refactoring
+
+Analyze full project structure.
+
+Improve:
+
+Folder organization
+
+Layer separation (Controller → Service → Repository → Domain)
+
+DTO usage
+
+Validation
+
+Exception handling
+
+Logging
+
+Security practices
+
+Apply SOLID principles.
+
+Introduce proper design patterns where missing.
+
+Create documentation:
+
+/docs/architecture-improvements.md
+
+Then STOP and wait for my approval.
+
+🔹 PHASE 2 — Core Finance Features
+
+Upgrade project into a complete finance tracking system.
+
+Add:
+
+Income & Expense management
+
+Categories
+
+Budget planning
+
+Recurring transactions
+
+Savings goals
+
+Debt tracking
+
+Investment tracking
+
+Net worth calculation
+
+Filtering, search, pagination
+
+Report export (CSV/PDF)
+
+Financial analytics basics
+
+Ensure backend APIs fully support dashboard data.
+
+Document:
+
+/docs/feature-enhancements.md
+
+STOP and wait.
+
+🔹 PHASE 3 — UI/UX Modernization
+
+Improve entire UI:
+
+Clean modern layout
+
+Responsive design
+
+Reusable components
+
+Loading & error states
+
+Form validation improvements
+
+Theme toggle (Light/Dark mode)
+
+Document:
+
+/docs/ui-improvements.md
+
+STOP and wait.
+
+🔹 PHASE 4 — Advanced Dashboard
+
+Redesign dashboard with:
+
+Financial summary cards
+
+Expense breakdown chart (Pie/Donut)
+
+Monthly trend chart (Line)
+
+Income vs Expense (Bar)
+
+Budget vs Actual
+
+Recent transactions section
+
+Financial health indicator
+
+Ensure backend endpoints support all data.
+
+Document:
+
+/docs/dashboard-enhancements.md
+
+STOP and wait.
+
+🔹 PHASE 5 — Profile Improvements
+
+Enhance profile:
+
+Edit profile
+
+Change password
+
+Profile picture upload
+
+Security settings
+
+Activity log
+
+Account deletion
+
+Better validation
+
+Secure password handling
+
+Document:
+
+/docs/profile-enhancements.md
+
+STOP and wait.
+
+🔹 PHASE 6 — Homepage Upgrade
+
+Improve homepage:
+
+Add dashboard preview image
+
+Add theme toggle
+
+Improve layout hierarchy
+
+Add feature highlights
+
+Add call-to-action section
+
+Improve visual design
+
+Document:
+
+/docs/homepage-updates.md
+
+STOP and wait.
+
+⚙️ Technical Expectations
+
+Clean Architecture
+
+SOLID principles
+
+REST best practices
+
+Proper error handling
+
+Modular structure
+
+Strategy / Factory / Builder / Repository patterns where relevant
+
+Scalable code
+
+No unnecessary comments
+
+No duplication
+
+If a major structural change is needed, explain before implementing.

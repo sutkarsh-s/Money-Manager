@@ -1,0 +1,17 @@
+---
+description: Always maintain project changelog entries
+alwaysApply: true
+---
+
+# Changelog Maintenance Rule
+
+- For every meaningful code or documentation change, update `CHANGELOG.md` in project root.
+- Add the new entry under the latest section with clear headings:
+  - `Added`
+  - `Changed`
+  - `Fixed`
+  - `Testing`
+- Include affected modules/services and endpoint/component names where relevant.
+- Keep entries concise, specific, and release-audit friendly.
+- Do not skip changelog updates for bug fixes, refactors, test-script changes, or infra updates.
+

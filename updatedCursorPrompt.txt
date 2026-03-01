@@ -1,0 +1,108 @@
+check below enhancements, go through it and do only if u also believe these enhancement should be incorporated
+
+1.  Production Enhancement Suggestion
+
+For async tasks:
+
+MDC does NOT automatically propagate across threads.
+
+If you use:
+
+@Async
+
+CompletableFuture
+
+ThreadPoolExecutor
+
+You need MDC propagation strategy.
+
+Otherwise correlation breaks.
+
+2.What If All Retries Fail?
+
+Spring Retry calls:
+
+@Recover
+public void recover(MailException ex, String to, String subject, String body)
+
+This runs after all retry attempts fail.
+
+Currently:
+
+log.error("Email sending failed permanently for {}", to);
+
+This is fallback handling.
+
+You could enhance it by:
+
+Saving failed emails to DB
+
+Pushing to message queue
+
+Sending alert
+
+Creating retry job
+
+3.
+
+⚠ What You Should Add for Production (Senior-Level Improvements)
+Enable Spring Retry
+
+Make sure you have:
+
+@EnableRetry
+
+In configuration.
+
+Without it → @Retryable does nothing.
+
+2️⃣ Async Email Sending
+
+Currently email sending is synchronous.
+
+If SMTP is slow:
+
+API response will slow down.
+
+Better:
+
+@Async
+public void sendEmail(...)
+
+Requires:
+
+@EnableAsync
+
+
+3 Use HTML Templates
+
+Use:
+
+Thymeleaf
+
+FreeMarker
+
+Mustache
+
+Instead of raw string body.
+
+More maintainable.
+
+5. modify landingpage.png to use updated one
+
+6a. getting this error while update password:
+c37971b | message=No static resource profile/password.
+core-service-1  | org.springframework.web.servlet.resource.NoResourceFoundException: No static resource profile/password.
+
+6b. Change context path of services to /api only and use v1.0 in api end points.
+7a. INcome page is not working. Lot of apis(almost every) in dashboard, categories, filters, planning, transaction and portfolio modules are breaking so fix them
+7b. tell and implement any industry standard way to check all api testing and working after every release so that if any issue comes it is automaticallu detected,
+instead of human effort tom find issue accross the application
+7c. check all api end points and modify accoreding to professional industry standards and update the code in ui also
+
+8. after making changes ensure all apis are working properly
+
+9. Follow best coding practises
+
+10. At the end document all the changes
+
